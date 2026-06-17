@@ -3,6 +3,7 @@
 > A desktop-based application designed to streamline operations for an eatery or small restaurant, with distinct interfaces for customers and cashiers.
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![JavaFX](https://img.shields.io/badge/JavaFX-007396?style=flat&logo=openjdk&logoColor=white)
 ![NetBeans](https://img.shields.io/badge/NetBeans_IDE-1B6AC6?style=flat&logo=apache-netbeans-ide&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![Apache Ant](https://img.shields.io/badge/Apache_Ant-A81C7D?style=flat&logo=apache&logoColor=white)
@@ -29,7 +30,7 @@ The J&J Eatery Management System digitizes the ordering process, enabling better
 
 | Layer | Technology |
 |---|---|
-| Language | Java (Swing/AWT for UI) |
+| Language | Java (Swing/AWT/JavaFX for UI) |
 | IDE | NetBeans IDE |
 | Build System | Apache Ant (`build.xml`) |
 | Database | MySQL via JDBC (`DBConnection.java`) |
